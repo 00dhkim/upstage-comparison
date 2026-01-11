@@ -75,7 +75,7 @@ MODELS = [
         "url": "https://api.friendli.ai/serverless/v1/chat/completions",
         "model": "LGAI-EXAONE/K-EXAONE-236B-A23B",
         "key": FRIENDLI_TOKEN,
-        "params": {"temperature": 0.0}
+        "params": {}
     }
 ]
 
