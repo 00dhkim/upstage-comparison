@@ -49,6 +49,17 @@
 - **K-EXAONE-236B-A23B**:
   > "국내여비의 계정과목은 **국내여비**이며, 계정 코드는 **02**입니다." (계정코드 오답)
 
+### 2.4 한국 대표 LLM 5종 API 비교 (요청 반영)
+아래 비교는 동일한 RAG 프롬프트로 각 모델의 응답을 수집해 요약하는 방식입니다. 현재 환경에는 API 토큰이 설정되어 있지 않아 실제 호출을 수행하지 못했습니다. 토큰/엔드포인트를 설정한 뒤 `src/eval_korean_models.py`를 실행해 표를 갱신하세요.
+
+| 모델 | 제공사 | API 호출 상태 | 요약 |
+| :--- | :--- | :--- | :--- |
+| **Solar Pro 2** | Upstage | 미수행 (UPSTAGE_API_KEY 필요) | - |
+| **HyperCLOVA X** | Naver | 미수행 (CLOVA_API_KEY/CLOVA_CHAT_URL 필요) | - |
+| **K-EXAONE** | LG AI | 미수행 (FRIENDLI_TOKEN 필요) | - |
+| **KoGPT** | Kakao | 미수행 (KAKAO_API_KEY/KAKAO_CHAT_URL 필요) | - |
+| **A.X** | SKT | 미수행 (SKT_API_KEY/SKT_CHAT_URL 필요) | - |
+
 ## 3. 기타 실패 사례 (Known Issues)
 제품 사용 과정에서 식별된 연동 및 UI 오류 사례입니다.
 
@@ -61,5 +72,4 @@
 - **증상**: 웹 콘솔(Playground)에서 PDF 파일 업로드 시 파싱 실패.
 - **에러 메시지**:
   > There was a problem fetching the results. Please try again later.
-
 
